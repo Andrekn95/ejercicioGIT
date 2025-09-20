@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Cambio desde branch A
+=======
+CAmbio desde branch B
+>>>>>>> branch-b
